@@ -1,0 +1,5 @@
+commit 12ad9eb23c5fa8181b715e6ad36269a3b19a8a8f
+Author: Rin <you@example.com>
+Date:   Fri Sep 19 21:16:38 2025 +0700
+
+    เพิ่มไฟล์โปรเจกต์ครั้งแรก
